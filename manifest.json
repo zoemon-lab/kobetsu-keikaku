@@ -1,0 +1,27 @@
+{
+  "name": "コベツケイカク｜個別の計画づくり",
+  "short_name": "コベツケイカク",
+  "description": "特別な支援が必要な子どもの「個別の指導計画」と「個別の教育支援計画」を作って印刷します。実態・願いから長期と短期のめあて、手立て、評価まで1つの画面で。「しっかり」「がんばる」などあいまいな言葉に気づかせ、場面・行い・目安のそろっためあてに",
+  "id": "/kobetsu-keikaku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#4f46e5",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
